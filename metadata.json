@@ -1,0 +1,8 @@
+{
+  "name": "Pradyuman - Cyber Audit Intelligence",
+  "description": "A premium cybersecurity monitoring and audit intelligence platform for real-time risk assessment and compliance mapping.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
